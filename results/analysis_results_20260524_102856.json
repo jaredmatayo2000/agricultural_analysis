@@ -1,0 +1,112 @@
+{
+  "trend_analysis": "{'linear_trend': {'slope': 0.13156350431966313, 'intercept': 0.30333851840675286, 'r_squared': 0.017571323915029226, 'p_value': 0.05875718780003657, 'std_error': 0.0692162427709983, 'annual_change_kg_per_ha': 0.13156350431966313}, 'trend_significant': np.False_}",
+  "climate_impact": {
+    "r_squared_linear": 0.02107962122840068,
+    "linear_model_summary": {
+      "rsquared": 0.02107962122840068,
+      "rsquared_adj": -0.0036405903567406916,
+      "aic": 361.01140802791826,
+      "bic": 380.9201279909836
+    },
+    "r_squared_rf": 0.046704254122998834,
+    "feature_importance": {
+      "avg_temperature_celsius": 0.30125203407131224,
+      "total_precipitation_mm": 0.20058288471608665,
+      "avg_humidity_percent": 0.15077616256319903,
+      "avg_soil_moisture_percent": 0.17234682791807565,
+      "solar_radiation_mj_m2": 0.17504209073132643
+    },
+    "rmse": 0.56170359623766
+  },
+  "predictive_models": {
+    "Ridge Regression": {
+      "train_r2": 0.9754835802158838,
+      "test_r2": 0.9541708062053977,
+      "test_rmse": 0.12642154666049926,
+      "test_mae": 0.098965576128382,
+      "model_type": "Ridge Regression"
+    },
+    "Random Forest": {
+      "train_r2": 0.9875392288464109,
+      "test_r2": 0.950230040901783,
+      "test_rmse": 0.13174484548771062,
+      "test_mae": 0.09198217580836991,
+      "model_type": "Random Forest",
+      "feature_importance": {
+        "n_efficiency": 0.9295640416091933,
+        "temp_precip_interaction": 0.025794609707876733,
+        "fertilizer_n_kg_ha": 0.01322552388831592,
+        "production_tonnes": 0.004412638613455234,
+        "gdd": 0.003540905440737393,
+        "min_temperature_celsius": 0.003100440300419195,
+        "wind_speed_ms": 0.002948329705234595,
+        "area_harvested_ha": 0.002011237656882643,
+        "fertilizer_k_kg_ha": 0.001677640391910574,
+        "avg_humidity_percent": 0.0016231864603567354
+      }
+    },
+    "Gradient Boosting": {
+      "train_r2": 0.997835241747398,
+      "test_r2": 0.970631916383447,
+      "test_rmse": 0.10120169688904448,
+      "test_mae": 0.07288639343991321,
+      "model_type": "Gradient Boosting",
+      "feature_importance": {
+        "n_efficiency": 0.9363917928915108,
+        "temp_precip_interaction": 0.026065022198699793,
+        "fertilizer_n_kg_ha": 0.021050539251733485,
+        "min_temperature_celsius": 0.003465116938028066,
+        "wind_speed_ms": 0.003094409795401843,
+        "production_tonnes": 0.0025491697399079674,
+        "avg_humidity_percent": 0.002270903605731135,
+        "pesticide_flag": 0.001908926735555527,
+        "fertilizer_p_kg_ha": 0.0012633374772664172,
+        "area_harvested_ha": 0.00045041401174428746
+      }
+    },
+    "best_model": "Gradient Boosting"
+  },
+  "data_summary": {
+    "total_samples": 204,
+    "numeric_features": [
+      "id_x",
+      "year",
+      "avg_yield",
+      "area_harvested_ha",
+      "production_tonnes",
+      "avg_temperature_celsius",
+      "total_precipitation_mm",
+      "avg_humidity_percent",
+      "avg_soil_moisture_percent",
+      "solar_radiation_mj_m2",
+      "max_temperature_celsius",
+      "min_temperature_celsius",
+      "wind_speed_ms",
+      "ph_level",
+      "nitrogen_mg_kg",
+      "phosphorus_mg_kg",
+      "potassium_mg_kg",
+      "organic_matter_percent",
+      "cation_exchange_capacity",
+      "depth_cm",
+      "id_y",
+      "fertilizer_n_kg_ha",
+      "fertilizer_p_kg_ha",
+      "fertilizer_k_kg_ha",
+      "temp_precip_interaction",
+      "gdd",
+      "water_availability",
+      "temperature_range",
+      "np_ratio",
+      "pk_ratio",
+      "n_efficiency",
+      "soil_quality_index",
+      "irrigation_flag",
+      "pesticide_flag"
+    ],
+    "date_range": {
+      "min_year": 0,
+      "max_year": 1
+    }
+  }
+}

@@ -1,0 +1,32 @@
+# config/config.yaml
+database:
+  path: "data/agricultural.db"
+  echo: false  # Set to true for SQL logging
+
+data_sources:
+  crop_yield:
+    table: "crop_yield_historical"
+    date_range: "2010-2023"
+  weather:
+    table: "daily_weather"
+    variables: ["temperature", "precipitation", "humidity", "soil_moisture"]
+  soil:
+    table: "soil_characteristics"
+    variables: ["ph", "nitrogen", "phosphorus", "potassium", "organic_matter"]
+
+pipeline:
+  batch_size: 10000
+  cache_enabled: true
+  parallel_processing: true
+  
+statistical_models:
+  significance_level: 0.05
+  cross_validation_folds: 5
+  random_seed: 42
+
+synthetic_data:
+  generate_if_missing: true
+  n_years: 15
+  n_regions: 5
+  n_crop_types: 4
+  start_year: 2010
